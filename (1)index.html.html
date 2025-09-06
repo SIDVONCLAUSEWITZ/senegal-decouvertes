@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sénégal Découvertes - Circuits immersifs et voyages authentiques au Sénégal avec Waly, guide expérimenté depuis 26 ans. Le Sénégal ne se visite pas, il se vit.">
+    <meta name="keywords" content="voyage Sénégal, circuit Sénégal, guide Sénégal, Dakar, Sine Saloum, Gorée, safari Bandia, Waly guide">
+    <meta name="author" content="Sénégal Découvertes">
+    
+    <!-- Open Graph pour réseaux sociaux -->
+    <meta property="og:title" content="Sénégal Découvertes - Voyages authentiques au Sénégal">
+    <meta property="og:description" content="Découvrez le Sénégal avec Waly, guide expérimenté depuis 26 ans. Circuits immersifs, rencontres authentiques et expériences uniques.">
+    <meta property="og:image" content="./images/hero-bg.jpg">
+    <meta property="og:url" content="https://votre-site.netlify.app">
+    <meta property="og:type" content="website">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+    
+    <title>Sénégal Découvertes - Voyages authentiques avec Waly</title>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="topbar">
+        <nav class="nav" aria-label="Navigation primaire">
+            <a class="brand" href="#accueil" aria-label="Accueil Sénégal Découvertes">
+                <span class="logo">Sénégal Découvertes</span>
+                <span class="tag">L'art du voyage au Sénégal</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+
+            <div class="menu" role="menubar">
+                <a href="#accueil" role="menuitem" class="active">Accueil</a>
+                <a href="#circuits" role="menuitem">Circuits</a>
+                <a href="#apropos" role="menuitem">À propos</a>
+                <a href="#faq" role="menuitem">FAQ</a>
+                <a href="#contact" role="menuitem">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO / ACCUEIL -->
+    <section id="accueil" class="hero" aria-label="Page d'accueil">
+        <div class="hero-inner">
+            <h1 class="slogan">"<em>Le Sénégal ne se visite pas, il se vit.</em>"</h1>
+            <div class="guide-signature">avec WALY, votre guide depuis 26 ans</div>
+            <p class="lead">Bienvenue chez <strong>Sénégal Découvertes</strong>, entre plages infinies, îles secrètes et traditions vivantes, chaque région raconte une histoire unique.
+                🌍 Ici, la Teranga — l'art d'accueillir — transforme chaque voyage en une rencontre humaine authentique.
+            </p>
+            <div class="cta">
+                <a href="#circuits" class="btn btn-primary">Voir nos circuits</a>
+                <a href="#contact" class="btn btn-ghost">Contact rapide</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CIRCUITS -->
+    <section id="circuits">
+        <div class="wrap">
+            <div class="section-title"><span class="dot"></span>
+                <h2>Circuits & Offres</h2>
+            </div>
+            <p class="sub">Des itinéraires variés et des offres adaptées à vos envies pour un voyage au Sénégal riche en découvertes.</p>
+
+            <div class="grid">
+                <!-- Card 1 -->
+                <article class="card span-6 span-4">
+                    <div class="card-media">
+                        <img src="./images/circuit1.jpg" alt="Îles du Saloum et pirogue au coucher du soleil" loading="lazy" />
+                        <span class="badge">9 jours / 8 nuits</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <h3>🏞 Merveilles du Sénégal</h3>
+                            <span class="price">à partir de 1 050€</span>
+                        </div>
+                        <p class="muted">Un concentré d'émotions entre plages, réserves, villages authentiques et lieux de mémoire.</p>
+                        <div class="row">
+                            <span class="pill">Première découverte</span>
+                            <span class="pill">Familles</span>
+                            <span class="pill">Couples</span>
+                            <span class="pill">Groupes d'amis</span>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button class="btn btn-primary" data-modal="c1">Découvrir</button>
+                        <a class="btn btn-ghost" href="#contact">Demander un devis</a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card span-6 span-4">
+                    <div class="card-media">
+                        <img src="./images/circuit2.jpg" alt="Chutes de Dindéfelo et reliefs du Sénégal oriental" loading="lazy" />
+                        <span class="badge">10 jours / 9 nuits</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <h3>⛰ Aventure en Pays Bassari</h3>
+                            <span class="price">à partir de 1 100€</span>
+                        </div>
+                        <p class="muted">Une odyssée rare vers le Sénégal oriental : montagnes, parcs, cascades et cultures Bassari & Bédik.</p>
+                        <div class="row">
+                            <span class="pill">Voyageurs expérimentés</span>
+                            <span class="pill">Amoureux de nature brute</span>
+                            <span class="pill">Passionnés de peuples et de traditions</span>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button class="btn btn-primary" data-modal="c2">Découvrir</button>
+                        <a class="btn btn-ghost" href="#contact">Demander un devis</a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card span-6 span-4">
+                    <div class="card-media">
+                        <img src="./images/circuit3.jpg" alt="Composez votre circuit sur-mesure" loading="lazy" />
+                        <span class="badge">Durée flexible</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <h3>✏️ Composez votre circuit</h3>
+                            <span class="price">sur devis</span>
+                        </div>
+                        <p class="muted">Un itinéraire cousu-main selon vos envies, votre rythme et vos rêves de voyage.</p>
+                        <div class="row">
+                            <span class="pill">Familles</span>
+                            <span class="pill">Couples</span>
+                            <span class="pill">Groupes</span>
+                            <span class="pill">Solo</span>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button class="btn btn-primary" data-modal="c3">Découvrir</button>
+                        <a class="btn btn-ghost" href="composez.html">Composer mon circuit</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODALS -->
+    <dialog id="c1">
+        <div class="modal-head">
+            <strong>🏞 Merveilles du Sénégal — 9j/8n</strong>
+            <button class="x" data-close>&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="kpis">
+                <span class="pill">1050€ par personne (6 à 8 pers)</span>
+                <span class="pill">1150€ par personne (4 pers)</span>
+                <span class="pill">1300€ par personne (2 pers)</span>
+            </div>
+            <p class="muted">Un voyage équilibré entre nature, culture et rencontres : Sine-Saloum en pirogue, safari à Bandia & Fathala, Joal-Fadiouth et la mémoire de Gorée.</p>
+            
+            <div class="itinerary">
+                <div class="itinerary-day day-1">
+                    <img src="./images/dakar.jpg" alt="Dakar" class="day-image" />
+                    <div class="day-content">
+                        <strong>J1 — Arrivée à Dakar</strong><br>
+                        Accueil à l'aéroport, installation, découverte libre ou repos selon l'heure d'arrivée.
+                    </div>
+                </div>
+                <div class="itinerary-day day-2">
+                    <img src="./images/saloum.jpg" alt="Sine Saloum" class="day-image" />
+                    <div class="day-content">
+                        <strong>J2 — Saly → Sine Saloum</strong><br>
+                        Route vers la région paisible du Sine Saloum. Entre mangroves, marchés locaux et villages sérères.
+                    </div>
+                </div>
+                <div class="itinerary-day day-3">
+                    <img src="./images/fathala.jpg" alt="Réserve de Fathala" class="day-image" />
+                    <div class="day-content">
+                        <strong>J3 — Toubacouta → Réserve de Fathala</strong><br>
+                        Safari en 4x4 dans une réserve où zèbres, girafes et buffles vivent en semi-liberté.
+                    </div>
+                </div>
+                <div class="itinerary-day day-4">
+                    <img src="./images/iles-saloum.jpg" alt="Îles du Saloum" class="day-image" />
+                    <div class="day-content">
+                        <strong>J4 — Îles du Saloum (Ndagane)</strong><br>
+                        Journée en pirogue dans un dédale de mangroves et d'îles silencieuses.
+                    </div>
+                </div>
+                <div class="itinerary-day day-5">
+                    <img src="./images/mar-lodge.jpg" alt="Mar Lodge" class="day-image" />
+                    <div class="day-content">
+                        <strong>J5 — Mar Lodge</strong><br>
+                        Immersion dans un lieu hors du temps : authenticité, nature et calme absolu.
+                    </div>
+                </div>
+                <div class="itinerary-day day-6">
+                    <img src="./images/joal-fadiouth.jpg" alt="Joal-Fadiouth" class="day-image" />
+                    <div class="day-content">
+                        <strong>J6 — Joal-Fadiouth → Saly</strong><br>
+                        Découverte de l'île aux coquillages et de la cohabitation harmonieuse entre musulmans et chrétiens.
+                    </div>
+                </div>
+                <div class="itinerary-day day-7">
+                    <img src="./images/bandia.jpg" alt="Réserve de Bandia" class="day-image" />
+                    <div class="day-content">
+                        <strong>J7 — Réserve de Bandia → Somone</strong><br>
+                        Rencontre avec les animaux sauvages et pause détente à la lagune.
+                    </div>
+                </div>
+                <div class="itinerary-day day-8">
+                    <img src="./images/goree.jpg" alt="Île de Gorée" class="day-image" />
+                    <div class="day-content">
+                        <strong>J8 — Dakar → Île de Gorée</strong><br>
+                        Visite poignante de l'île de Gorée, mémoire vive de l'Histoire.
+                    </div>
+                </div>
+                <div class="itinerary-day day-9">
+                    <img src="./images/farniente.jpg" alt="Farniente" class="day-image" />
+                    <div class="day-content">
+                        <strong>J9 — Farniente & départ</strong><br>
+                        Temps libre, derniers souvenirs, puis transfert aéroport.
+                    </div>
+                </div>
+            </div>
+            <div class="dl">
+                <div class="box">
+                    <strong>Inclus</strong>
+                    <ul>
+                        <li>Transferts & transports</li>
+                        <li>Hébergements confortables</li>
+                        <li>Entrées sites & réserves</li>
+                        <li>Repas + eau minérale</li>
+                        <li>Accompagnement par guide</li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <strong>Non inclus</strong>
+                    <ul>
+                        <li>Vols internationaux</li>
+                        <li>Boissons (hors eau)</li>
+                        <li>Dépenses personnelles</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sep"></div>
+            <p class="muted"><em>"Ce circuit, je l'ai pensé comme un kaléidoscope : chaque jour une ambiance différente, chaque étape un nouveau visage du
+            Sénégal. Ce pays, je ne vous le montre pas. Je vous le fais ressentir."</em> — Waly, votre guide</p>
+        </div>
+    </dialog>
+
+    <dialog id="c2">
+        <div class="modal-head">
+            <strong>⛰ Aventure en Pays Bassari — 10j/9n</strong>
+            <button class="x" data-close>&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="kpis">
+                <span class="pill">1100€ par personne (6 à 8 pers)</span>
+                <span class="pill">1250€ par personne (4 pers)</span>
+                <span class="pill">1500€ par personne (2 pers)</span>
+            </div>
+            <p class="muted">Odyssée vers le Sénégal oriental : Bandia, Niokolo-Koba, navigation sur le fleuve Gambie, Dindéfelo, Kédougou et villages Bassari & Bédik.</p>
+            
+            <div class="itinerary">
+                <div class="itinerary-day day-1">
+                    <img src="./images/toubab-dialao.jpg" alt="Toubab Dialao" class="day-image" />
+                    <div class="day-content">
+                        <strong>J1 — France → Dakar → Toubab Dialao</strong><br>
+                        Arrivée, premier contact avec l'ambiance sénégalaise en bord d'océan.
+                    </div>
+                </div>
+                <div class="itinerary-day day-2">
+                    <img src="./images/bandia.jpg" alt="Réserve de Bandia" class="day-image" />
+                    <div class="day-content">
+                        <strong>J2 — Toubab Dialao → Réserve de Bandia → Kaolack</strong><br>
+                        Safari express à Bandia, puis départ vers l'intérieur du pays.
+                    </div>
+                </div>
+                <div class="itinerary-day day-3">
+                    <img src="./images/route-niokolo.jpg" alt="Route vers Niokolo-Koba" class="day-image" />
+                    <div class="day-content">
+                        <strong>J3 — Kaolack → Tambacounda → Niokolo-Koba</strong><br>
+                        Longue route vers le cœur vert du Sénégal, traversée de villages peuls.
+                    </div>
+                </div>
+                <div class="itinerary-day day-4">
+                    <img src="./images/niokolo-koba.jpg" alt="Parc National du Niokolo-Koba" class="day-image" />
+                    <div class="day-content">
+                        <strong>J4 — Parc National du Niokolo-Koba</strong><br>
+                        Safari dans le plus grand parc du pays : singes, antilopes, crocodiles, peut-être lions.
+                    </div>
+                </div>
+                <div class="itinerary-day day-5">
+                    <img src="./images/fleuve-gambie.jpg" alt="Fleuve Gambie" class="day-image" />
+                    <div class="day-content">
+                        <strong>J5 — Niokolo → Wassadou</strong><br>
+                        Navigation paisible sur le fleuve Gambie, au milieu des hippopotames et oiseaux exotiques.
+                    </div>
+                </div>
+                <div class="itinerary-day day-6">
+                    <img src="./images/dindefelo.jpg" alt="Chutes de Dindéfelo" class="day-image" />
+                    <div class="day-content">
+                        <strong>J6 — Pays Bassari & Chutes de Dindéfelo</strong><br>
+                        Randonnée dans les montagnes, baignade dans des cascades, rencontre avec les peuples Bassari et Bédik.
+                    </div>
+                </div>
+                <div class="itinerary-day day-7">
+                    <img src="./images/kedougou.jpg" alt="Kédougou" class="day-image" />
+                    <div class="day-content">
+                        <strong>J7 — Kédougou → Mako</strong><br>
+                        Immersion dans un village minier au bord du fleuve, nuit magique à la belle étoile.
+                    </div>
+                </div>
+                <div class="itinerary-day day-8">
+                    <img src="./images/retour-ouest.jpg" alt="Retour vers l'ouest" class="day-image" />
+                    <div class="day-content">
+                        <strong>J8 — Mako → Tambacounda → Kaolack</strong><br>
+                        Retour progressif vers l'ouest. Haltes culturelles en chemin.
+                    </div>
+                </div>
+                <div class="itinerary-day day-9">
+                    <img src="./images/goree.jpg" alt="Île de Gorée" class="day-image" />
+                    <div class="day-content">
+                        <strong>J9 — Kaolack → Dakar → Gorée</strong><br>
+                        Retour à la capitale et visite poignante de l'île de Gorée.
+                    </div>
+                </div>
+                <div class="itinerary-day day-10">
+                    <img src="./images/depart.jpg" alt="Départ" class="day-image" />
+                    <div class="day-content">
+                        <strong>J10 — Départ pour la France</strong><br>
+                        Transfert aéroport selon l'horaire de votre vol.
+                    </div>
+                </div>
+            </div>
+            <div class="dl">
+                <div class="box">
+                    <strong>Inclus</strong>
+                    <ul>
+                        <li>Transports intérieurs</li>
+                        <li>Hôtels / campements / écolodges</li>
+                        <li>Guide francophone</li>
+                        <li>Repas quotidiens + eau</li>
+                        <li>Droits d'entrée parcs & réserves</li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <strong>Non inclus</strong>
+                    <ul>
+                        <li>Vols internationaux</li>
+                        <li>Boissons (hors eau)</li>
+                        <li>Dépenses personnelles</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="sep"></div>
+            <p class="muted"><em>"Dans le Sénégal oriental, il n'y a pas de carte postale. Juste la vie, brute et belle. Quand on entre dans un village
+            bassari, on ne regarde pas. On apprend." — Waly, votre guide</em>
+            </p>
+        </div>
+    </dialog>
+
+    <dialog id="c3">
+        <div class="modal-head">
+            <strong>✏️ Composez votre circuit sur-mesure</strong>
+            <button class="x" data-close>&times;</button>
+        </div>
+        <div class="modal-body">
+            <p class="muted">Parce que votre voyage mérite d'être unique. Chez Voyages Découverte Sénégal, chaque itinéraire
+                est une promesse d'authenticité. Nous ne vendons pas des vacances, nous créons des expériences sur mesure.
+            </p>
+
+            <div class="kpis">
+                <span class="pill">Durée flexible</span>
+                <span class="pill">Budget adapté</span>
+                <span class="pill">Sur devis</span>
+            </div>
+
+            <h4>📌 Comment ça marche ?</h4>
+            <ol>
+                <li>Vous remplissez un court formulaire (ou nous contactez directement).</li>
+                <li>Nous échangeons avec vous pour comprendre vos attentes.</li>
+                <li>Nous construisons un itinéraire unique, rien que pour vous.</li>
+                <li>Vous ajustez si nécessaire. On affine ensemble.</li>
+                <li>Vous partez, libre, confiant, impatient.</li>
+            </ol>
+
+            <h4>🌿 Quelques idées d'expériences</h4>
+            <ul>
+                <li>Safari dans une réserve naturelle</li>
+                <li>Excursion en pirogue dans les îles du Saloum</li>
+                <li>Rencontre avec des communautés locales</li>
+                <li>Dîner sous les étoiles dans un village reculé</li>
+                <li>Cérémonie traditionnelle ou initiation artisanale</li>
+                <li>Journée de repos sur une plage cachée</li>
+            </ul>
+
+            <h4>👤 Pour qui ?</h4>
+            <ul>
+                <li>Curieux en quête de vrai</li>
+                <li>Familles qui veulent sens & sécurité</li>
+                <li>Couples en quête d'émotion</li>
+                <li>Groupes d'amis pour rire & se reconnecter</li>
+                <li>Voyageurs solos pour un moment précieux</li>
+            </ul>
+
+            <div class="sep"></div>
+            <p class="muted"><em>"Quand vous composez votre propre itinéraire, vous ne suivez plus un chemin tout tracé.
+                    Vous marchez dans vos propres pas. Et c'est là que le voyage devient inoubliable."</em> — Waly, votre
+                guide</p>
+        </div>
+    </dialog>
+
+    <!-- A PROPOS -->
+    <section id="apropos">
+        <div class="wrap about">
+            <div class="about-text">
+                <div class="section-title"><span class="dot"></span>
+                    <h2>À propos</h2>
+                </div>
+                <p class="sub">Voyager au Sénégal, c'est plus qu'un séjour : c'est une rencontre humaine, une immersion
+                    authentique et sécurisée.</p>
+                <p>
+                    Nous créons des voyages qui se vivent au rythme des régions et des visages. Du Sine Saloum mystique à la
+                    Casamance joyeuse,
+                    en passant par Dakar vibrante ou Saint-Louis au charme colonial, chaque étape est pensée pour conjuguer
+                    découverte, sérénité et authenticité.
+                    Nos circuits sont flexibles et personnalisables : vous choisissez votre chemin, nous nous occupons du
+                    reste.
+                </p>
+                <ul>
+                    <li>Approche <strong>humaine</strong> et responsable, centrée sur la rencontre</li>
+                    <li>Itinéraires <strong>authentiques</strong>, mêlant nature, culture et échanges</li>
+                    <li>Accompagnement par un <strong>guide francophone expérimenté</strong></li>
+                    <li>Voyages <strong>sécurisés</strong> et adaptés à toutes les générations</li>
+                </ul>
+                <div class="cta"><a href="#circuits" class="btn btn-primary">Découvrir les offres</a></div>
+            </div>
+
+            <div class="gallery">
+                <img src="./images/gallery1.jpg" alt="Paysage du Sénégal" class="gallery-img" />
+                <img src="./images/gallery2.jpg" alt="Culture sénégalaise" class="gallery-img" />
+                <img src="./images/gallery3.jpg" alt="Nature du Sénégal" class="gallery-img" />
+                <img src="./images/gallery4.jpg" alt="Traditions du Sénégal" class="gallery-img" />
+                <img src="./images/gallery5.jpg" alt="Faune du Sénégal" class="gallery-img" />
+                <img src="./images/gallery6.jpg" alt="Artisanat sénégalais" class="gallery-img" />
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <h2>📘 FAQ — Voyages Découverte Sénégal</h2>
+        <details>
+            <summary>❓ Le Sénégal est-il un pays sûr pour voyager ?</summary>
+            <p>Absolument. Le Sénégal est l'un des pays les plus stables d'Afrique de l'Ouest. Les zones que nous proposons
+                sont
+                sécurisées, accueillantes et connues pour leur hospitalité. Notre guide local est toujours présent pour vous
+                accompagner, vous conseiller et garantir une tranquillité d'esprit totale.</p>
+        </details>
+        <details>
+            <summary>❓ Est-ce que je peux voyager seul(e) ?</summary>
+            <p>Oui. Que vous voyagiez seul(e), en couple ou en groupe, nous adaptons chaque circuit à votre situation. Nous proposons
+            aussi des <b>voyages en groupe</b> (rencontres, partages, moments forts). Vous ne serez jamais livré à vous-même, tout est
+            organisé <b>avec soin et humanité.</b></p>
+        </details>
+        <details>
+            <summary>❓ Les circuits incluent-ils les billets d'avion ?</summary>
+            <p>Non. Nos tarifs <b>n'incluent pas les vols internationaux.</b> Pourquoi ? Pour vous laisser <b>la liberté</b> de choisir votre
+            compagnie, vos horaires et votre budget. Mais nous pouvons bien sûr vous <b>aider à les réserver</b> ou vous conseiller.</p>
+        </details>
+        <details>
+            <summary>❓ Que comprend exactement le prix du circuit ?</summary>
+            <p>✅ Hébergements, transports, guide local, activités, repas, eau.<br>❌ Non inclus : vols internationaux,
+                boissons (hors eau), dépenses personnelles.</p>
+        </details>
+        <details>
+            <summary>❓ Puis-je personnaliser le voyage ?</summary>
+            <p>Oui, entièrement. Nous croyons au voyage sur-mesure : vous pouvez ajouter ou enlever des étapes, modifier le rythme,
+            choisir un style d'hébergement, etc. Il suffit de nous le dire lors de la demande de devis.</p>
+        </details>
+        <details>
+            <summary>❓ Est-ce que le guide reste avec nous tout le long ?</summary>
+            <p>Oui. Le guide (professionnel, francophone, local) vous accompagne à chaque étape. C'est <b>votre interlocuteur</b>, votre pont
+            culturel, votre protecteur… et souvent, un ami au retour.</p>
+        </details>
+        <details>
+            <summary>❓ Comment réserver mon circuit ?</summary>
+            <ol>
+                <li>Choisissez un circuit ou composez le vôtre</li>
+                <li>Remplissez le formulaire</li>
+                <li>Réception d'une proposition sous 24h</li>
+                <li>Validation et détails pratiques</li>
+            </ol>
+        </details>
+        <details>
+            <summary>❓ Peut-on payer en plusieurs fois ?</summary>
+            <p>Oui. Nous proposons le paiement en deux ou trois fois si besoin. Un premier acompte est demandé pour confirmer la
+            réservation, le reste peut être réglé avant le départ.</p>
+        </details>
+        <details>
+            <summary>❓ Que se passe-t-il si j'annule ?</summary>
+            <p>En cas d'annulation :
+            ● Plus de 30 jours avant le départ : remboursement intégral hors frais d'acompte
+            ● Moins de 30 jours : remboursement partiel selon les frais engagés
+            Nous sommes humains, on discute toujours selon la situation.</p>
+        </details>
+        <details>
+            <summary>❓ Est-ce adapté aux enfants ou aux personnes âgées ?</summary>
+            <p>Oui. Nos circuits sont adaptés à <b>toutes les générations</b>. En famille, en couple, entre amis, ou même senior, nous
+            ajustons le rythme, les étapes et les activités. Signalez simplement vos besoins particuliers dans le devis.</p>
+        </details>
+        <details>
+            <summary>❓ Je suis végétarien / allergique / intolérant… Vous vous adaptez ?</summary>
+            <p>Évidemment. Il suffit de nous prévenir et notre équipe organisera tout : repas spéciaux, hébergements adaptés, rythme
+            personnalisé. Votre santé et votre bien-être sont notre priorité.</p>
+        </details>
+        <details>
+            <summary>❓ Quelle est la meilleure période pour visiter le Sénégal ?</summary>
+            <p>La meilleure période va de <b>novembre à mai</b> : climat sec, agréable, parfait pour découvrir le pays sans chaleur extrême.
+            Mais chaque saison a <b>ses charmes</b>. Parlez-nous de vos disponibilités, on vous guidera.</p>
+        </details>
+        <details>
+            <summary>❓ Est-ce que je dois parler français ?</summary>
+            <p>Le français est la langue officielle du pays. Nos guides sont <b>francophones</b>, donc aucun souci de communication. Et si
+            vous ne parlez que peu le français, on peut vous proposer un accompagnateur bilingue sur demande.</p>
+        </details>
+    </section>
+
+    <section id="contact">
+        <div class="wrap contact">
+            <div>
+                <div class="section-title"><span class="dot"></span>
+                    <h2>Contact</h2>
+                </div>
+                <p class="sub">Une question, une envie précise, un groupe ? Écrivez-nous ou passez en direct sur
+                    WhatsApp.</p>
+            </div>
+
+            <article class="card">
+                <div class="card-body">
+                    <div class="row" style="gap:16px">
+                        <div class="pill">📍 Adresse : Dakar / Saly (Sénégal)</div>
+                        <div class="pill">📞 Téléphone : +221 77 356 32 60</div>
+                        <div class="pill">✉️ Email : sidney4work@gmail.com</div>
+                    </div>
+                    <div class="sep"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Discuter en direct</h3>
+                    <p class="muted">Conseils rapides, disponibilité, devis personnalisé.</p>
+                    <a class="btn btn-primary" id="wplink" href="#">Discuter sur WhatsApp</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>© 2025 Sénégal Découvertes — Tous droits réservés.</p>
+            <p class="footer-quote">« Le Sénégal est prêt. Il vous attend. »</p>
+        </div>
+    </footer>
+
+    <div class="whatsapp">
+        <a id="waFloat" href="#" aria-label="Discuter sur WhatsApp">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path
+                    d="M19.11 17.72c-.29-.14-1.7-.84-1.97-.94-.27-.1-.46-.14-.66.14-.19.29-.76.94-.93 1.13-.17.19-.34.22-.63.07-.29-.14-1.21-.44-2.31-1.41-.85-.75-1.43-1.68-1.6-1.96-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.14-.66-1.59-.9-2.18-.24-.57-.48-.49-.66-.5l-.56-.01c-.19 0-.5.07-.76.36-.26.29-1 1-1 2.44 0 1.44 1.03 2.84 1.18 3.03.14.19 2.02 3.08 4.9 4.32.69.3 1.23.48 1.66.61.7.22 1.34.19 1.84.12.56-.08 1.7-.69 1.94-1.35.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34z" />
+            </svg>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
